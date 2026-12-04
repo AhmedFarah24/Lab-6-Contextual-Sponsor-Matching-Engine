@@ -32,3 +32,4 @@ The package audit reported zero vulnerabilities.
 ## Commit
 Commit reference will be recorded after pushing
 the project to GitHub.
+Implementation commit: 31b8ef1ae6ca8a42b447632aef66ba570344133e
